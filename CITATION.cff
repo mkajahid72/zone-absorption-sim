@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "zone-absorption-sim: tenant absorption, occupancy and employment simulation for industrial parks and economic zones"
+abstract: "Tenant absorption, occupancy and employment simulation for industrial parks and economic zones."
+authors:
+  - name: "MKA Shahinoor Rahman Jahid"
+version: 0.1.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/mkajahid72/zone-absorption-sim"
+keywords:
+  - industrial park
+  - economic zone
+  - absorption
+  - occupancy
+  - Bass diffusion
+  - Monte Carlo
+  - real estate

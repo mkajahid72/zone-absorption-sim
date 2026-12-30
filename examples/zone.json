@@ -1,0 +1,81 @@
+{
+  "_note": "SYNTHETIC, ILLUSTRATIVE DATA ONLY. Every number in this file was made up to demonstrate the input format. It does not describe any real zone, project, market or tenant.",
+  "name": "Illustrative Zone 1 (synthetic)",
+  "horizon_years": 15,
+  "periods_per_year": 4,
+  "phases": [
+    {"year": 0, "area_ha": 60},
+    {"year": 3, "area_ha": 80},
+    {"year": 6, "area_ha": 60}
+  ],
+  "demand": {"model": "bass", "p": 0.02, "q": 0.38, "m": 120},
+  "infrastructure": {
+    "_note": "Readiness is a step function: 60% until the power connection at year 1, then 100%.",
+    "readiness": [
+      {"year": 0, "level": 0.6},
+      {"year": 1, "level": 1.0}
+    ]
+  },
+  "pricing": {"price_index": 1.0, "elasticity": 1.2},
+  "plots": {"min_ha": 0.5, "max_ha": 15},
+  "metrics": {
+    "occupancy_target": 0.8,
+    "underutilisation_threshold": 0.5,
+    "job_years": [5, 10]
+  },
+  "sectors": [
+    {
+      "name": "Light manufacturing",
+      "share": 0.5,
+      "mean_size_ha": 2.0,
+      "size_sigma": 0.6,
+      "jobs_per_ha": 120,
+      "ramp_years": 2.0,
+      "rent_per_ha_year": 40000,
+      "lease_term_years": 10,
+      "renewal_probability": 0.8,
+      "exit_hazard": 0.02
+    },
+    {
+      "name": "Logistics",
+      "share": 0.3,
+      "mean_size_ha": 3.5,
+      "size_sigma": 0.5,
+      "jobs_per_ha": 35,
+      "ramp_years": 1.0,
+      "rent_per_ha_year": 32000,
+      "lease_term_years": 7,
+      "renewal_probability": 0.7,
+      "exit_hazard": 0.03
+    },
+    {
+      "name": "Agro-processing",
+      "share": 0.2,
+      "mean_size_ha": 1.5,
+      "size_sigma": 0.7,
+      "jobs_per_ha": 90,
+      "ramp_years": 1.5,
+      "rent_per_ha_year": 36000,
+      "lease_term_years": 8,
+      "renewal_probability": 0.75,
+      "exit_hazard": 0.04
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Delayed power connection",
+      "overrides": {
+        "infrastructure": {
+          "readiness": [
+            {"year": 0, "level": 0.2},
+            {"year": 3, "level": 1.0}
+          ]
+        }
+      }
+    },
+    {
+      "name": "Lower pricing (-15%)",
+      "overrides": {"pricing": {"price_index": 0.85}}
+    }
+  ]
+}

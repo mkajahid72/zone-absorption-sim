@@ -1,0 +1,15 @@
+# SYNTHETIC, ILLUSTRATIVE DATA ONLY - made-up cumulative tenant take-up, not observations from any real zone.
+# t = years since launch; cumulative = cumulative number of tenants signed.
+t,cumulative
+1,4
+2,4
+3,9
+4,13
+5,20
+6,27
+7,33
+8,42
+9,47
+10,57
+11,57
+12,59
